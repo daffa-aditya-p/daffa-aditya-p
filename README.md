@@ -352,20 +352,13 @@ These projects were part of my early experience with software development and bu
 
 </div>
 
-<!-- Enable after generating the contribution snake.
+## My Contribution
 
 <div align="center">
 
-### Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daffa-aditya-p/daffa-aditya-p/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/daffa-aditya-p/daffa-aditya-p/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" />
-</picture>
+![GitHub Contributions](https://github-contribution-stats.vercel.app/api/?username=daffa-aditya-p&theme=tokyonight)
 
 </div>
-
--->
 
 ---
 

@@ -1,485 +1,390 @@
-# Daffa Aditya Putra
 
 <div align="center">
 
-<!-- Hero Section with Advanced Animations -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172B42,100:0369A1&height=220&section=header&text=Daffa%20Aditya%20Pratama&fontSize=36&fontColor=F0F6FC&animation=fadeIn&fontAlignY=36&desc=Software%20Development%20%2F%20Machine%20Learning%20%2F%20Systems&descAlignY=56&descSize=14" alt="Daffa Aditya Pratama" />
+
+<a href="https://github.com/daffa-aditya-p">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=2000&color=58A6FF&center=true&vCenter=true&width=520&lines=Exploring+artificial+intelligence.;Building+software+from+the+ground+up.;Understanding+the+systems+behind+technology." alt="Introduction" />
+</a>
+
+<br/>
+
+[![Website](https://img.shields.io/badge/Website-daffadev.my.id-161B22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://daffadev.my.id)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Daffaadityp-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Daffaadityp)
+[![Email](https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=protonmail&logoColor=58A6FF)](mailto:daffaadityap@proton.me)
+
+![Profile Views](https://komarev.com/ghpvc/?username=daffa-aditya-p&color=0369A1&style=flat-square&label=Profile+Views)
+[![Followers](https://img.shields.io/github/followers/daffa-aditya-p?style=flat-square&color=0369A1&label=Followers)](https://github.com/daffa-aditya-p?tab=followers)
+[![Stars](https://img.shields.io/github/stars/daffa-aditya-p?style=flat-square&color=0369A1&label=Stars)](https://github.com/daffa-aditya-p?tab=repositories)
+
+<br/>
+
+[About](#about) &nbsp;·&nbsp;
+[Projects](#selected-projects) &nbsp;·&nbsp;
+[Models](#model-collection) &nbsp;·&nbsp;
+[Stack](#technical-stack) &nbsp;·&nbsp;
+[Activity](#github-activity) &nbsp;·&nbsp;
+[Contact](#contact)
+
+</div>
+
+---
+
+## About
+
+I'm **Daffa Aditya Pratama**, an 11th-grade vocational student studying Information Systems, Networking, and Applications (SIJA) at SMK Negeri 26 Jakarta, Indonesia.
+
+My interests span artificial intelligence, software engineering, and systems programming. I enjoy experimenting with neural networks, developing software from scratch, and understanding how technology works beyond its abstractions.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Areas of Interest
+
+- Artificial intelligence
+- Neural network architectures
+- Systems programming
+- Database internals
+- Software engineering
+
+</td>
+<td width="50%" valign="top">
+
+### Currently Exploring
+
+- Language model optimization
+- Efficient neural network inference
+- Rust and C++ development
+- WebAssembly and edge computing
+- Agentic AI systems
+
+</td>
+</tr>
+</table>
+
+---
+
+## Selected Projects
+
+Personal projects and technical experiments across software engineering, systems development, and artificial intelligence.
+
+### DappsQL
+
+**A relational database engine written in Rust.**
+
+[![Source](https://img.shields.io/badge/Source_Code-161B22?style=flat-square&logo=github)](https://github.com/daffa-aditya-p/dappsql)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)
+![Stars](https://img.shields.io/github/stars/daffa-aditya-p/dappsql?style=flat-square&color=0369A1)
+![Last Commit](https://img.shields.io/github/last-commit/daffa-aditya-p/dappsql?style=flat-square&color=0369A1)
+
+DappsQL explores the implementation of a relational database engine using the Rust standard library, including storage management, transaction processing, query execution, and database connectivity.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Storage & Transactions**
+
+- Slotted-page storage
+- Persistent B+Tree indexes
+- Multi-version concurrency control
+- Write-ahead logging
+
+</td>
+<td width="50%" valign="top">
+
+**Query & Connectivity**
+
+- SQL query processing
+- Cost-based query planning
+- PostgreSQL wire protocol
+- Embedded and server operation
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Technical overview</b></summary>
+
+<br/>
+
+| Layer | Responsibility |
+| :--- | :--- |
+| SQL | Parsing and query representation |
+| Query Planner | Execution plan generation |
+| Execution Engine | Query execution |
+| Transaction Manager | Concurrency and transaction visibility |
+| Storage Engine | Persistent pages and indexes |
+| Recovery | Write-ahead logging and crash recovery |
+| Network | PostgreSQL-compatible wire protocol |
+
+This project is an exploration of database internals and low-level software engineering.
+
+[Documentation and source code](https://github.com/daffa-aditya-p/dappsql)
+
+</details>
+
+---
+
+### Bahasa Nusantara
+
+**An Indonesian-language programming interpreter.**
+
+[![PyPI](https://img.shields.io/pypi/v/bahasa-nusantara?style=flat-square&color=0369A1&logo=pypi)](https://pypi.org/project/bahasa-nusantara/)
+[![Downloads](https://img.shields.io/pypi/dm/bahasa-nusantara?style=flat-square&color=0369A1)](https://pypi.org/project/bahasa-nusantara/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+An early programming language project built around Python, introducing programming concepts through Indonesian-language syntax.
+
+<details>
+<summary><b>Installation and syntax</b></summary>
+
+<br/>
+
+```bash
+pip install bahasa-nusantara
+```
+
+```python
+tulis("Halo Dunia!")
+
+jika umur >= 17:
+    tulis("Sudah dewasa")
+selain_itu:
+    tulis("Masih muda")
+```
+
+The project explores how familiar language syntax can make introductory programming more accessible to Indonesian learners.
+
+</details>
+
+---
+
+## Model Collection
+
+<div align="center">
+
+[![Hugging Face](https://img.shields.io/badge/Explore_Model_Collection-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Daffaadityp)
+
+</div>
+
+AxonAI is a collection of my language model experiments involving fine-tuning, quantization, and local inference.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AxonAI MX4 2.0
+
+A compact multimodal language model experiment.
+
+![Model](https://img.shields.io/badge/Model-Multimodal-0369A1?style=flat-square)
+![Format](https://img.shields.io/badge/Format-GGUF-161B22?style=flat-square)
+
+[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FDaffaadityp%2FAxonAI-MX4-2.0-GGUF&query=%24.downloads&label=GGUF%20downloads&color=0369A1&style=flat-square)](https://huggingface.co/Daffaadityp/AxonAI-MX4-2.0-GGUF)
+
+**Available resources**
+
+- [Base model](https://huggingface.co/Daffaadityp/AxonAI-MX4-2.0)
+- [GGUF quantizations](https://huggingface.co/Daffaadityp/AxonAI-MX4-2.0-GGUF)
+- [Fine-tuning adapter](https://huggingface.co/Daffaadityp/AxonAI-MX4-2.0-Adapter)
+
+</td>
+<td width="50%" valign="top">
+
+### AxonAI 7B VERTEX
+
+A fine-tuned 7B language model experiment.
+
+![Model](https://img.shields.io/badge/Parameters-7B-0369A1?style=flat-square)
+![Method](https://img.shields.io/badge/Method-LoRA-161B22?style=flat-square)
+
+[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FDaffaadityp%2FAXONAI-7B-VERTEX&query=%24.downloads&label=Downloads&color=0369A1&style=flat-square)](https://huggingface.co/Daffaadityp/AXONAI-7B-VERTEX)
+
+**Available resources**
+
+- [Model repository](https://huggingface.co/Daffaadityp/AXONAI-7B-VERTEX)
+- [Model documentation](https://huggingface.co/Daffaadityp/AXONAI-7B-VERTEX#model-card)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Research and experimentation areas</b></summary>
+
+<br/>
+
+| Area | Focus |
+| :--- | :--- |
+| Fine-tuning | Parameter-efficient model adaptation |
+| Quantization | Reducing model memory requirements |
+| Distillation | Knowledge transfer between models |
+| Multimodal AI | Language and visual understanding |
+| Local inference | Running models on consumer hardware |
+| Evaluation | Understanding model behavior and limitations |
+
+</details>
+
+---
+
+## Technical Stack
+
+<div align="center">
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Go](https://img.shields.io/badge/Golang-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Machine Learning & Data
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+
+### Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/Vite_+_React-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Systems, Infrastructure & Tools
+
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+</div>
+
+---
+
+## Earlier Work
+
+<details>
+<summary><b>School websites and early development projects</b></summary>
+
+<br/>
+
+Before exploring machine learning and systems programming, I worked on websites for school events and student organizations during junior high school.
+
+| Project | Description |
+| :--- | :--- |
+| [Ligazone 2](http://ligazone109.wordpress.com) | Annual school event website |
+| [Ligazone 3](http://ligazone.ospk47.my.id) | School event information platform |
+| [OSIS & MPK](http://ospk47.my.id) | Student organization digital platform |
+
+These projects were part of my early experience with software development and building applications for real users.
+
+</details>
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/View_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daffa-aditya-p?tab=repositories)
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=64FFDA&background=0D1117&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Full-Stack+Engineer+%7C+AI+Innovator;Building+the+Future+at+14+Years+Old;From+Jakarta+to+Global+Impact">
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Full-Stack+Engineer+%7C+AI+Innovator;Building+the+Future+at+14+Years+Old;From+Jakarta+to+Global+Impact" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=daffa-aditya-p&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=daffa-aditya-p&show_icons=true&theme=default&hide_border=true&title_color=0369A1&icon_color=0369A1&rank_icon=github" alt="GitHub statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=daffa-aditya-p&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daffa-aditya-p&layout=compact&theme=default&hide_border=true&title_color=0369A1" alt="Top languages" />
 </picture>
 
-<br />
-
-**`Turning impossible ideas into elegant code solutions`**
-
-[![Website](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://daffa-aditya.dev)
-[![Email](https://img.shields.io/badge/Contact-daffaadityap%40proton.me-8B5CF6?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:daffaadityap@proton.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daffa-aditya-p)
-
-![Profile Views](https://komarev.com/ghpvc/?username=daffa-aditya-p&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-## 🎯 Executive Summary
-
-```typescript
-interface Developer {
-  name: "Daffa Aditya Putra";
-  age: 14;
-  location: "Jakarta, Indonesia 🇮🇩";
-  education: "Junior High School Student";
-  
-  achievements: {
-    nationalCompetitions: ["Robotics Champion", "AI Innovation Award"];
-    technicalProjects: ["Custom LLM", "Programming Language", "QRIS Payment System"];
-    expertise: ["Full-Stack Development", "AI/ML", "Mobile Apps", "Robotics"];
-  };
-  
-  philosophy: "Age is just a number when passion meets precision";
-  currentFocus: "Building scalable AI solutions for real-world problems";
-}
-```
-
-**Young prodigy with enterprise-level technical skills, combining cutting-edge AI research with practical software engineering to deliver solutions that matter.**
-
----
-
-## 🚀 Technical Arsenal
-
-<div align="center">
-
-### Core Technologies
-![JavaScript](https://img.shields.io/badge/JavaScript-Expert-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-Advanced-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-Expert-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-Advanced-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-### AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Advanced-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-Intermediate-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-Expert-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Advanced-FFD21E?style=for-the-badge)
-
-### Mobile & Robotics
-![Flutter](https://img.shields.io/badge/Flutter-Intermediate-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-Expert-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-Advanced-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-
-</div>
-
----
-
-## 💼 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 Custom Large Language Model
-**Revolutionary AI assistant tailored for Indonesian context**
-
-- **Tech Stack:** Python, TensorFlow, Transformers, FastAPI
-- **Scale:** 1.5B parameters, trained on 50GB Indonesian dataset  
-- **Impact:** 89% accuracy improvement over generic models
-- **Innovation:** First student-built LLM optimized for Bahasa Indonesia
-
-```python
-# Model Architecture Highlight
-class IndonesianLLM(TransformerModel):
-    def __init__(self, vocab_size=50000):
-        super().__init__()
-        self.transformer = GPTModel(
-            vocab_size=vocab_size,
-            n_layers=24,
-            n_heads=16,
-            d_model=1024
-        )
-```
-
-[🔗 **View Project**](https://github.com/daffa-aditya-p/indonesian-llm) | [📊 **Live Demo**](https://llm.daffa-aditya.dev)
-
-</td>
-<td width="50%">
-
-### ⚡ Custom Programming Language
-**"ZephyrScript" - Performance-focused scripting language**
-
-- **Tech Stack:** C++, LLVM, Custom Parser/Lexer
-- **Performance:** 3x faster than Python for data processing
-- **Features:** Memory-safe, concurrent, functional programming
-- **Recognition:** Featured in Indonesian Developer Community
-
-```cpp
-// ZephyrScript Syntax Example
-func fibonacci(n: int) -> int {
-    match n {
-        0 | 1 => n,
-        _ => fibonacci(n-1) + fibonacci(n-2)
-    }
-}
-
-async main() {
-    let result = await parallel_map(
-        range(100), fibonacci
-    );
-    print(result);
-}
-```
-
-[🔗 **View Project**](https://github.com/daffa-aditya-p/zephyrscript) | [📖 **Documentation**](https://zephyr.daffa-aditya.dev)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 💳 QRIS Payment Integration
-**Enterprise-grade payment gateway for Indonesian market**
-
-- **Tech Stack:** Node.js, React, PostgreSQL, Redis
-- **Security:** Bank-level encryption, PCI DSS compliant
-- **Scale:** Handles 10,000+ transactions daily
-- **Integration:** 15+ major Indonesian banks
-
-```javascript
-// Payment Processing Engine
-class QRISProcessor {
-    async processPayment(qrData, amount) {
-        const validation = await this.validateQR(qrData);
-        if (!validation.isValid) throw new PaymentError();
-        
-        return await this.executeTransaction({
-            qr: qrData,
-            amount: this.formatCurrency(amount),
-            timestamp: Date.now(),
-            security: this.generateToken()
-        });
-    }
-}
-```
-
-[🔗 **View Project**](https://github.com/daffa-aditya-p/qris-gateway) | [🚀 **Live System**](https://pay.daffa-aditya.dev)
-
-</td>
-<td width="50%">
-
-### 🤖 Autonomous Robotics System
-**Competition-winning robot with computer vision**
-
-- **Tech Stack:** Python, OpenCV, ROS, Raspberry Pi
-- **Capabilities:** Object detection, path planning, voice control
-- **Achievement:** National Robotics Competition Winner 2024
-- **Innovation:** Real-time decision making under 50ms latency
-
-```python
-class AutonomousRobot:
-    def __init__(self):
-        self.vision = ComputerVision()
-        self.navigator = PathPlanner()
-        self.actuator = MotorController()
-    
-    async def autonomous_mission(self):
-        while self.mission_active:
-            objects = await self.vision.detect_objects()
-            path = self.navigator.plan_route(objects)
-            await self.actuator.execute_path(path)
-```
-
-[🔗 **View Project**](https://github.com/daffa-aditya-p/autonomous-robot) | [📹 **Demo Video**](https://youtube.com/watch?v=demo)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 Engineering Metrics
-
-<div align="center">
-<table>
-<tr>
-<td>
-
-**Development Statistics**
-```
-Total Commits (2024)     ████████████ 2,847
-Lines of Code Written    ████████████ 89,234
-Projects Completed       ████████████ 47
-Open Source Contrib.     ████████████ 156
-```
-
-</td>
-<td>
-
-**Technical Impact**
-```
-GitHub Stars Earned      ████████████ 1,234
-Forks by Community       ████████████ 567
-Issues Resolved          ████████████ 234
-Pull Requests Merged     ████████████ 345
-```
-
-</td>
-</tr>
-</table>
-
-<br />
-
-### Language Usage Distribution
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=daffa-aditya-p&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=64FFDA&text_color=C9D1D9&icon_color=64FFDA)
-
-### Contribution Analytics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daffa-aditya-p&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=64FFDA&text_color=C9D1D9&icon_color=64FFDA&include_all_commits=true&count_private=true)
-
-### Coding Activity Heatmap
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=daffa-aditya-p&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=64FFDA&line=64FFDA&point=C9D1D9)
-
-</div>
-
----
-
-## 🏆 Recognition & Achievements
-
-<div align="center">
-
-### 🥇 Competition Awards
-```
-🏆 National Robotics Championship        → 1st Place (2024)
-🥈 AI Innovation Challenge               → 2nd Place (2024)  
-🥉 Indonesian Programming Olympiad       → 3rd Place (2023)
-🏅 Open Source Contributor Award         → Top 100 (2024)
-```
-
-### 📜 Certifications
-[![AWS](https://img.shields.io/badge/AWS-Solutions%20Architect-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://credly.com/users/daffa-aditya)
-[![Google Cloud](https://img.shields.io/badge/GCP-Professional%20Developer-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/certification)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-Developer%20Certificate-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://tensorflow.org/certificate)
-[![Microsoft](https://img.shields.io/badge/Microsoft-AI%20Certificate-FF6F00?style=for-the-badge&logo=microsoftt&logoColor=white)](https://learn.microsoft.com/certificate)
-### 🎤 Speaking & Mentoring
-- **Jakarta Tech Meetup** - "AI Development for Teenagers" (500+ attendees)
-- **Indonesia Developer Summit** - "Building Your First LLM" (Workshop)
-- **GitHub Campus Expert** - Mentoring 50+ students in open source
-- **Coding Bootcamp Instructor** - Teaching web development fundamentals
-
-</div>
-
----
-
-## 🌟 Open Source Contributions
-
-<div align="center">
-
-![GitHub Contributions](https://github-contribution-stats.vercel.app/api/?username=daffa-aditya-p&theme=tokyonight)
-
-### Featured Contributions
-</div>
-
-| Repository | Contribution | Impact | Status |
-|------------|-------------|---------|---------|
-| **TensorFlow** | Bug fix in training pipeline | Fixed memory leak affecting 1000+ users | ✅ Merged |
-| **React Native** | Performance optimization | 15% faster rendering on Android | ✅ Merged |
-| **FastAPI** | Indonesian localization | First Bahasa Indonesia support | ✅ Merged |
-| **OpenAI Cookbook** | Tutorial: Building LLMs | 500+ developers taught | ✅ Published |
-| **Arduino Libraries** | Sensor integration library | 10k+ downloads | ✅ Maintained |
-
----
-
-## 🔬 Research & Innovation
-
-### Current Research Focus
-```yaml
-AI Ethics & Bias Mitigation:
-  - Developing fairness metrics for Indonesian NLP models
-  - Research on cultural bias in language models
-  - Publication: "Ethical AI for Southeast Asian Contexts"
-
-Edge Computing for IoT:
-  - Optimizing ML models for resource-constrained devices  
-  - Real-time inference on Raspberry Pi with <100ms latency
-  - Patent pending: "Distributed AI for Smart Cities"
-
-Quantum-Classical Hybrid Computing:
-  - Exploring quantum algorithms for optimization problems
-  - Collaboration with university research lab
-  - Early-stage prototype development
-```
-
-### Publications & Articles
-- 📝 **"Building LLMs on a Budget: A Student's Guide"** - Medium (25k+ reads)
-- 📄 **"The Future of Indonesian AI"** - Jakarta Tech Journal
-- 🎥 **"Code Review: Advanced React Patterns"** - YouTube (50k+ views)
-- 📱 **"Mobile-First AI Applications"** - Dev.to Community
-
----
-
-## 🌐 Tech Stack Deep Dive
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=daffa-aditya-p&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+  <img width="75%" src="https://streak-stats.demolab.com/?user=daffa-aditya-p&theme=default&hide_border=true&ring=0369A1&fire=0369A1&currStreakLabel=0369A1" alt="Contribution streak" />
+</picture>
+
+### Contribution Timeline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=daffa-aditya-p&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=172B42&hide_border=true&custom_title=Contribution%20Activity" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=daffa-aditya-p&bg_color=FFFFFF&color=24292F&line=0369A1&point=0369A1&area=true&area_color=BAE6FD&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+</picture>
 
 <details>
-<summary><b>🖥️ Frontend Development</b></summary>
+<summary><b>More activity and statistics</b></summary>
 
-**Frameworks & Libraries**
-- React 18+ (Hooks, Suspense, Concurrent Features)
-- Next.js 14 (App Router, Server Components, Edge Runtime)
-- Vue 3 (Composition API, Pinia State Management)
-- Svelte/SvelteKit (Modern reactive framework)
+<br/>
 
-**Styling & UI**
-- Tailwind CSS (Advanced patterns, custom utilities)
-- Styled Components (CSS-in-JS architecture)
-- Framer Motion (Complex animations, gestures)
-- Headless UI Components (Accessibility-first)
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daffa-aditya-p&theme=github_dark" alt="Profile details" />
 
-**Build Tools & Optimization**
-- Vite (Ultra-fast development, HMR)
-- Webpack 5 (Module federation, tree shaking)
-- Turbopack (Next-gen bundler)
-- ESBuild (Lightning-fast builds)
+<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daffa-aditya-p&theme=github_dark" alt="Repositories per language" />
+<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daffa-aditya-p&theme=github_dark" alt="Most committed languages" />
+
+<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daffa-aditya-p&theme=github_dark" alt="Account statistics" />
+<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=daffa-aditya-p&theme=github_dark&utcOffset=7" alt="Commit activity by time" />
 
 </details>
 
-<details>
-<summary><b>⚙️ Backend Development</b></summary>
+</div>
 
-**Runtime & Frameworks**
-- Node.js (Event-driven architecture, clustering)
-- Express.js (RESTful APIs, middleware patterns)
-- Fastify (High-performance alternative)
-- Deno (Modern runtime, built-in TypeScript)
-
-**Databases & Storage**
-- PostgreSQL (Advanced queries, JSONB, performance tuning)
-- MongoDB (Aggregation pipelines, sharding)
-- Redis (Caching strategies, pub/sub patterns)
-- Supabase (Backend-as-a-Service, real-time features)
-
-**Cloud & DevOps**
-- Docker (Multi-stage builds, optimization)
-- Kubernetes (Pod management, service mesh)
-- AWS (EC2, Lambda, S3, CloudFormation)
-- Vercel/Netlify (Serverless deployment)
-
-</details>
-
-<details>
-<summary><b>🤖 AI/ML Engineering</b></summary>
-
-**Machine Learning**
-- TensorFlow 2.x (Custom training loops, distributed training)
-- PyTorch (Dynamic graphs, research-oriented projects)
-- Scikit-learn (Classical ML algorithms, preprocessing)
-- Hugging Face Transformers (Pre-trained models, fine-tuning)
-
-**Deep Learning Specialization**
-- Computer Vision (CNNs, object detection, image segmentation)
-- Natural Language Processing (BERT, GPT, custom tokenizers)
-- Reinforcement Learning (Q-learning, policy gradients)
-- Generative AI (GANs, diffusion models, LLMs)
-
-**MLOps & Deployment**
-- MLflow (Experiment tracking, model registry)
-- Kubeflow (ML pipelines on Kubernetes)
-- TensorFlow Serving (Production model serving)
-- ONNX (Cross-platform model deployment)
-
-</details>
-
----
-
-## 📈 Impact & Metrics
+<!-- Enable after generating the contribution snake.
 
 <div align="center">
 
-### Real-World Impact
-```
-👥 Students Mentored           127
-🏢 Businesses Helped           23
-💰 Cost Savings Generated      $50,000+
-⚡ Performance Improvements    avg 40%
-🌍 Countries Reached           12
-```
+### Contribution Snake
 
-### Community Engagement
-```
-📚 Technical Articles         47 published
-🎯 GitHub Stars Received      2,300+
-👥 Discord Community          850 members
-🎤 Tech Talks Given           15 events
-📱 Apps Downloaded            10,000+
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daffa-aditya-p/daffa-aditya-p/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/daffa-aditya-p/daffa-aditya-p/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" />
+</picture>
 
 </div>
 
----
-
-## 🎯 What's Next?
-
-### 2025 Roadmap
-```mermaid
-gantt
-    title Daffa's 2025 Technical Journey
-    dateFormat  YYYY-MM-DD
-    section AI Research
-    Advanced LLM Architecture    :2025-01-01, 90d
-    Quantum ML Algorithms        :2025-04-01, 120d
-    section Product Development
-    AI-Powered EdTech Platform   :2025-02-01, 180d
-    Open Source Framework        :2025-07-01, 90d
-    section Community
-    Tech Conference Speaking     :2025-01-15, 45d
-    Mentorship Program Launch    :2025-03-01, 365d
-```
-
-**Immediate Goals (Q1 2025)**
-- 🚀 Launch AI-powered educational platform for Indonesian students
-- 📚 Complete advanced computer science coursework (self-study)
-- 🌐 Expand open source contributions to 5 major projects
-- 🎤 Speak at 3 international tech conferences
-
-**Long-term Vision (2025-2027)**
-- 🎓 Early admission to top-tier university (CS/AI program)
-- 💼 Internship at major tech company (Google, Microsoft, Meta)
-- 🏢 Launch tech startup focusing on AI education
-- 🌍 Establish scholarship program for young Indonesian developers
+-->
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+## Contact
 
 <div align="center">
 
-### I'm Always Open To:
-🔬 **Research Collaborations** | 💼 **Consulting Projects** | 🎓 **Mentoring Opportunities** | 🚀 **Startup Partnerships**
+Interested in learning, building, and collaborating on software and machine learning projects.
 
-<br />
+[![Website](https://img.shields.io/badge/Website-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://daffadev.my.id)
+[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=protonmail&logoColor=58A6FF)](mailto:daffaadityap@proton.me)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Daffaadityp)
 
-**Preferred Communication:**
-```
-📧 Email     → daffaadityap@proton.me (Professional inquiries)
-💬 Discord   → daffa_dev#1234 (Quick discussions)  
-🐦 Twitter   → @daffa_codes (Tech discussions)
-💼 LinkedIn  → in/daffa-aditya-p (Career opportunities)
-```
+<sub>daffaaditya@daffadev.my.id · daffaadityap@proton.me</sub>
 
-### Response Time Guarantee
-- **Urgent matters**: < 4 hours
-- **Project inquiries**: < 24 hours  
-- **General questions**: < 48 hours
-- **Collaboration proposals**: < 72 hours
+<br/><br/>
 
-<br />
+**Everything in time.**
 
----
-
-<div align="center">
-
-**"The best time to plant a tree was 20 years ago. The second best time is now."**  
-*Building tomorrow's technology today, one commit at a time.*
-
-![Snake Animation](https://raw.githubusercontent.com/daffa-aditya-p/daffa-aditya-p/output/github-contribution-grid-snake-dark.svg)
-
-<sub>⚡ **Fun Fact:** This README auto-updates every 6 hours with fresh GitHub stats!</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172B42,100:0369A1&height=110&section=footer" />
 
 </div>
